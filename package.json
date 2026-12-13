@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "ingest": "tsx --env-file=.env --env-file=.env.local scripts/ingest.ts"
+    "ingest": "tsx --env-file=.env --env-file=.env.local scripts/ingest.ts",
+    "eval:rules": "tsx scripts/eval-rules.ts",
+    "eval:declines": "tsx scripts/eval-declines.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

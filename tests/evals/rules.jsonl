@@ -1,0 +1,10 @@
+{"q":"How long is each cross-examination period in CX?","expect":["2|two"],"cite":"Rule 3"}
+{"q":"Who has to present the Value in a CX round?","expect":["affirmative"],"cite":"Rule 5"}
+{"q":"How many objections can a Mock Trial team make in a preliminary round and in an elimination round?","expect":["2|two","3|three"],"cite":"Rule 4"}
+{"q":"Can I give my whole Oratory speech in Spanish?","expect":["english"],"cite":"Rule 7"}
+{"q":"What can an Extemp speaker bring into the Competition Room?","expect":["index card"],"cite":"Rule 10"}
+{"q":"How many pages of evidence can a CX team bring?","expect":["10|ten"],"cite":"Rule 11"}
+{"q":"What do Mock Trial teams have to submit before trial?","expect":["one.?page|1.?page"],"cite":"Rule 602"}
+{"q":"Can a competitor be disqualified for arriving late to a round?","expect":["15"],"cite":""}
+{"q":"Can I prepare my Extemp speech ahead of time?","expect":["prohibit|not allowed|can't|cannot|may not"],"cite":"Rule 11"}
+{"q":"What are the dates of the 2027 Texas Great Debate?","refuses":true,"cite":""}
