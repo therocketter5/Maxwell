@@ -2,11 +2,11 @@ import { embed } from "@/lib/embed";
 import { createClient } from "@/lib/supabase/server";
 import { createAdminClient } from "@/lib/supabase/admin";
 
-export type Chunk = { id: string; content: string; metadata: { doc?: string; year?: number; section?: string; rule?: string } };
+export type Chunk = { id: string; content: string; metadata: { doc?: string; year?: number; section?: string; rule?: string; category?: string } };
 
 export function label(c: Chunk) {
   const m = c.metadata;
-  return [m.doc, m.section, m.rule && `Rule ${m.rule}`].filter(Boolean).join(", ");
+  return [m.doc, m.section].filter(Boolean).join(", "); // the section already carries the rule number
 }
 
 // Signed-in users search through their own session, so row level security decides what they see.
