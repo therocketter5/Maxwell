@@ -20,7 +20,9 @@ export async function proxy(request: NextRequest) {
   );
   const { data: { user } } = await supabase.auth.getUser();
   const open = request.nextUrl.pathname.startsWith("/login") || request.nextUrl.pathname.startsWith("/auth");
-  if (!user && !open) return NextResponse.redirect(new URL("/login", request.url));
+  // Dev only: skip the login redirect. Never active in production builds.
+  const bypass = process.env.NODE_ENV === "development" && process.env.DEV_BYPASS_AUTH === "true";
+  if (!user && !open && !bypass) return NextResponse.redirect(new URL("/login", request.url));
   return response;
 }
 
